@@ -29,7 +29,7 @@ Instead of importing raw OLTP tables directly into Power BI, a dedicated analyti
 
 ### 1. Sales Overview
 *Tracks overall revenue, costs, order volume, average order value, sales channels (Reseller vs. Online), monthly trends, and geographic distribution.*
-![Sales Dashboard](images/01_sales_overview.jpg)
+![Sales Dashboard](images/01_sales.overview.jpg)
 
 ### 2. Product Performance & Profitability
 *Analyzes category breakdowns, top-selling products, and a Profitability Matrix comparing revenue against profit margin across subcategories.*
