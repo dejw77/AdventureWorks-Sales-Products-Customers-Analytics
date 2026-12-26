@@ -1,0 +1,2 @@
+# AdventureWorks-Sales-Products-Customers-Analytics
+It's my first Power BI Project. I am self-taught in Power BI. For my first project I used data bank from Microsoft called "Adventure Works". Adventure Works is a company which is selling bikes and accessories all around the world. In my project I focused mainly on analytics of Sales, Products and Customers, using various connections between data.
